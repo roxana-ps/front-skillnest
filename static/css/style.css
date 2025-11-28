@@ -1,0 +1,119 @@
+/* Resetear valores por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Paleta de colores */
+:root {
+    --color-barra: #f8d7cf;
+    --color-boton: #ffdf00;
+    --color-btn-hover: #ffd100;
+    --fondo: #f5f5f5;
+    --color-tarjeta: white;
+    --color-borde: black;
+}
+
+/* Definir fuente para la página */
+body {
+    font-family: "Josefin Sans", sans-serif;
+    padding: 20px;
+    background: var(--fondo);
+}
+
+.header {
+    background-color: var(--color-barra);
+    width: 100%;
+    max-width: 1200px;
+    padding: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+main {
+    display: flex;
+    max-width: 1200px;
+    gap: 20px;
+}
+
+/* Columna izquierda */
+.colum-izq {
+    width: 20%;
+}
+
+.tarjeta {
+    background: var(--color-tarjeta);
+    border: solid var(--color-borde);
+    margin: 45px 20px 0px 5px;
+    padding: 40px 40px 0px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.bi-person-circle {
+    font-size: 120px;
+    margin: 30px auto;
+}
+
+.tarjeta h2 {
+    margin: 25px 0 0 auto;
+    font-size: 30px;
+}
+
+/* Columna derecha */
+.colum-der {
+    width: 80%;
+}
+
+.titulo-der {
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+/* Tarjetas de publicaciones */
+.tarjeta-me-gusta {
+    background: var(--color-tarjeta);
+    padding: 20px;
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.interior-tarjeta {
+    margin-bottom: 15px;
+}
+
+.nombre {
+    margin: 0 0 15px 0;
+}
+
+.texto {
+    margin: 0;
+}
+
+/*Separo área del botón like*/
+.like-area {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+.like-area button {
+    padding: 6px 14px;
+    background: var(--color-boton);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.like-area button:hover {
+    background: var(--color-btn-hover);
+}

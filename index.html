@@ -1,0 +1,89 @@
+<!DOCTYPE html> <!-- Para indicar documento HTML5 -->
+<html lang="es"> <!-- Contenido en español -->
+
+<head>
+    <!-- Codificación UTF-8, permite ñ, acentos, emojis -->
+    <meta charset="UTF-8">
+    <!-- Para que el diseño sea responsive en celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Autora del documento -->
+    <meta name="author" content="roxana.palma.sagredo@gmail.com">
+    <!-- Título de la pestaña del navegador -->
+    <title>Me gusta - Parte 2 (Core)</title>
+
+    <!-- Google Fonts Josefin Sans-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+
+    <!-- CDN Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Archivo de estilos css -->
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header">Network</div>
+    </header>
+
+    <main>
+        <div class="colum-izq">
+            <div class="tarjeta">
+                <i class="bi bi-person-circle"></i>
+                <h2>Adrien Desplatz</h2>
+            </div>
+        </div>
+
+        <div class="colum-der">
+            <h2 class="titulo-der">Your Feed</h2>
+
+            <!-- Tarjeta 1 -->
+            <div class="tarjeta-me-gusta">
+                <div class="interior-tarjeta">
+                    <h2 class="nombre">Linn O.</h2>
+                    <p class="texto">Acabo de configurar este nuevo bot de Discord, cuéntenme que opinan ustedes.
+                        <a href="#">link</a>
+                    </p>
+                </div>
+
+                <div class="like-area">
+                    <span class="contador">0</span> like(s)
+                    <button onclick="sumarLike(this)">Like</button>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="tarjeta-me-gusta">
+                <div class="interior-tarjeta">
+                    <h2 class="nombre">Lina K.</h2>
+                    <p class="texto">Acabo de terminar este <a href="#">nuevo comic</a>, denle un vistazo.</p>
+                </div>
+
+                <div class="like-area">
+                    <span class="contador">0</span> like(s)
+                    <button onclick="sumarLike(this)">Like</button>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="tarjeta-me-gusta">
+                <div class="interior-tarjeta">
+                    <h2 class="nombre">Mateo H.</h2>
+                    <p class="texto">No puedo dejar de escuchar este <a href="#">album</a>. ¿A quién más le gusta?</p>
+                </div>
+
+                <div class="like-area">
+                    <span class="contador">0</span> like(s)
+                    <button onclick="sumarLike(this)">Like</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="static/js/script.js"></script>
+</body>
+
+</html>
